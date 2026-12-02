@@ -2,9 +2,9 @@ import { BRAND } from "../data/content";
 import { waLink } from "../lib/whatsapp";
 
 const links = [
-  { href: "#protecao", label: "Proteção" },
-  { href: "#como-funciona", label: "Como funciona" },
-  { href: "#depoimentos", label: "Depoimentos" },
+  { href: "#protecao", label: "O que fazemos" },
+  { href: "#como-funciona", label: "Método" },
+  { href: "#quem-eu-ajudo", label: "Quem eu ajudo" },
   { href: "#sobre", label: "Sobre" },
   { href: "#faq", label: "FAQ" },
 ];
@@ -24,10 +24,10 @@ export default function Header() {
           ))}
         </nav>
         <a
-          href={waLink("Olá! Quero falar com um consultor sobre seguro de vida.")}
+          href={waLink("Olá! Quero agendar uma reunião estratégica sobre proteção patrimonial.")}
           className="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-paper transition hover:bg-ink-light"
         >
-          Falar com um consultor
+          Fale conosco
         </a>
       </div>
     </header>

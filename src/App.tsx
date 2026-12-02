@@ -2,8 +2,6 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import Consultoria from "./components/Consultoria";
 import Antivenda from "./components/Antivenda";
-import Infoproduto from "./components/Infoproduto";
-import ConsultivaDigital from "./components/ConsultivaDigital";
 import Simulador from "./components/Simulador";
 import ProvaSocial from "./components/ProvaSocial";
 import Produtos from "./components/Produtos";
@@ -18,9 +16,7 @@ function App() {
       <Header />
       <Hero />
       <Consultoria />
-      <Infoproduto />
       <Antivenda />
-      <ConsultivaDigital />
       <ProvaSocial />
       <Simulador />
       <Produtos />

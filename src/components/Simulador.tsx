@@ -21,15 +21,15 @@ export default function Simulador() {
     <section id="simulador" className="bg-ink py-24 text-paper">
       <div className="mx-auto max-w-6xl px-6">
         <p className="text-sm font-semibold uppercase tracking-wide text-gold">
-          Simulador
+          Diagnóstico preliminar
         </p>
         <h2 className="mt-2 max-w-2xl text-3xl font-bold tracking-tight">
-          Quanto de proteção a sua família precisa?
+          Qual o tamanho da proteção que a sua família precisa?
         </h2>
         <p className="mt-4 max-w-2xl text-paper/70">
-          Isto não é uma cotação de preço — é o tamanho da proteção para a
-          sua situação. O prêmio só entra na conversa com o consultor,
-          depois que a cobertura fizer sentido para você.
+          Isto não é uma cotação de preço — é uma estimativa do tamanho da
+          proteção para a sua situação. O valor da cobertura e as condições
+          entram na reunião estratégica, depois do diagnóstico completo.
         </p>
 
         <div className="mt-12 grid gap-10 rounded-3xl bg-paper/5 p-8 md:grid-cols-2 md:p-12">
@@ -92,11 +92,11 @@ export default function Simulador() {
             </div>
             <a
               href={waLink(
-                `Olá! Simulei minha proteção: renda de ${formatBRL(renda)}, ${dependentes} dependentes, ${formatBRL(dividas)} em dívidas e ${anos} anos de proteção. A proteção sugerida foi ${formatBRL(cobertura)}. Quero falar com um consultor.`,
+                `Olá! Fiz um diagnóstico preliminar: renda de ${formatBRL(renda)}, ${dependentes} dependentes, ${formatBRL(dividas)} em dívidas e ${anos} anos de proteção. A proteção sugerida foi ${formatBRL(cobertura)}. Quero agendar uma reunião estratégica.`,
               )}
               className="mt-8 rounded-full bg-gold px-6 py-3.5 text-center font-semibold text-ink transition hover:bg-gold-dark"
             >
-              Levar esse diagnóstico para um consultor
+              Levar este diagnóstico para a reunião estratégica
             </a>
           </div>
         </div>

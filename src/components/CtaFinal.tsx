@@ -3,10 +3,10 @@ import { waLink } from "../lib/whatsapp";
 import { BRAND } from "../data/content";
 
 const objetivos = [
-  "Renda familiar",
-  "Financiamento do imóvel",
-  "Sócios do negócio",
-  "Herança / sucessão",
+  "Proteção da renda",
+  "Continuidade do negócio",
+  "Planejamento sucessório",
+  "Segurança financeira da família",
   "Outro",
 ];
 
@@ -23,13 +23,14 @@ export default function CtaFinal() {
     <section className="bg-ink py-24 text-paper">
       <div className="mx-auto max-w-2xl px-6 text-center">
         <h2 className="text-3xl font-bold tracking-tight">
-          O dia mais importante é o dia em que você começa.
+          O maior patrimônio da sua família é a sua capacidade de gerar
+          renda.
         </h2>
         <p className="mt-4 text-paper/70">
-          Fale com um consultor da {""}
-          <span className="font-semibold text-gold">{BRAND}</span>. A gente
-          entende a sua situação e monta o diagnóstico, sem custo e sem
-          compromisso.
+          Vamos desenvolver uma estratégia de proteção que preserve tudo o
+          que você construiu. Fale com {" "}
+          <span className="font-semibold text-gold">{BRAND}</span>, sem
+          custo e sem compromisso.
         </p>
 
         <form
@@ -83,7 +84,7 @@ export default function CtaFinal() {
             href={waLink(mensagem)}
             className="mt-2 block rounded-full bg-gold px-6 py-3.5 text-center font-semibold text-ink transition hover:bg-gold-dark"
           >
-            Falar com um consultor no WhatsApp
+            Agendar minha reunião estratégica
           </a>
           <p className="text-center text-xs text-paper/40">
             Ao enviar, seu WhatsApp abre com a mensagem pronta. Sem custo e
