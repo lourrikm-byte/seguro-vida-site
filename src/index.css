@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #0f2540;
+  --color-ink-light: #1c3a5e;
+  --color-paper: #faf8f4;
+  --color-paper-dim: #f1ede4;
+  --color-gold: #c89a4a;
+  --color-gold-dark: #a97f36;
+  --color-good: #2f7a52;
+  --font-sans: "Inter", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
